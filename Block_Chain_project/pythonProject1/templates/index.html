@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blockchain Healthcare</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f4f7fa;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    header {
+      background: #005792;
+      color: white;
+      padding: 1em;
+      text-align: center;
+    }
+    .container {
+      width: 90%;
+      max-width: 700px;
+      margin: 2em auto;
+      background: white;
+      padding: 2em;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #005792;
+      margin-top: 0;
+    }
+    label {
+      display: block;
+      margin-top: 1em;
+    }
+    input, select {
+      width: 100%;
+      padding: 0.7em;
+      margin-top: 0.5em;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      margin-top: 1.5em;
+      padding: 0.8em 2em;
+      background: #005792;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #003f6f;
+    }
+    .links {
+      margin-top: 1.5em;
+    }
+    .links a {
+      margin-right: 1em;
+      color: #005792;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Healthcare Data Privacy Using Blockchain</h1>
+  </header>
+  <div class="container">
+    <h2>Add Medical Record</h2>
+    <form action="/submit" method="POST">
+      <label for="patient_id">Patient ID</label>
+      <input type="text" name="patient_id" required>
+
+      <label for="patient_name">Name</label>
+      <input type="text" name="patient_name" required>
+
+      <label for="age">Age</label>
+      <input type="number" name="age" required>
+
+      <label for="gender">Gender</label>
+      <select name="gender" required>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+        <option value="Other">Other</option>
+      </select>
+
+      <label for="hospital_id">Hospital ID</label>
+      <input type="text" name="hospital_id" required>
+
+      <label for="record">Medical Record</label>
+      <input type="text" name="record" required>
+
+      <label for="doctor">Doctor</label>
+      <input type="text" name="doctor" required>
+
+      <button type="submit">Add Record</button>
+    </form>
+    <div class="links">
+      <a href="/data">Import CSV Records</a>
+      <a href="/chain">View Blockchain</a>
+    </div>
+  </div>
+</body>
+</html>
